@@ -681,8 +681,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a614692f0ef0b2e46a4ec33cc782c610, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  score: 0
   scoreText: {fileID: 441329057}
+  gameOverScreen: {fileID: 1825648395}
 --- !u!4 &1162926105
 Transform:
   m_ObjectHideFlags: 0
@@ -716,7 +716,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1227150032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1051,7 +1051,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   rb: {fileID: 1752956255}
-  jumpStrength: 15.5
+  flapStrength: 15.15
+  uiManager: {fileID: 1162926104}
 --- !u!1 &1825648395
 GameObject:
   m_ObjectHideFlags: 0
@@ -1067,7 +1068,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1825648396
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1172,13 +1173,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1162926104}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: PlayAgain
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
